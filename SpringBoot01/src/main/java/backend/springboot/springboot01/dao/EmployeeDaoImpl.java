@@ -17,6 +17,7 @@ public class EmployeeDaoImpl implements EmployeeDao{
 
     @Override
     public int insertEmployee(String name) {
+        IO.println("DaoImpl 처리 요청 받음");
         int res = jdbcTemplate.update(insert_sql, name, null);
         IO.println("DaoImpl 에서 처리 완료. res : " + res);
         return res;

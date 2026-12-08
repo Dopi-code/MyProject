@@ -18,6 +18,6 @@ public class Employee {
     private Long id;
     @Column
     private String name;
-    @Column
+    @Column(name = "created_at")
     private LocalDateTime createdAt;
 }
