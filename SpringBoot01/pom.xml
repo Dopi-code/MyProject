@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>backend.springboot</groupId>
-    <artifactId>Springboot01</artifactId>
+    <artifactId>SpringBoot01</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>Springboot01</name>
     <description>Springboot01</description>
