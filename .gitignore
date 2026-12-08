@@ -1,6 +1,28 @@
+### Build / Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+build/
+
+### IntelliJ IDEA & IDE ###
 .idea/
 *.iml
+*.iws
+*.ipr
+.vscode/
+
+### Secret / Local Config ###
+.env
 *.env
-.mvnw
-.mvnw.cmd
-.gitattributes
+application-local.yaml
+application-local.yml
+application-local.properties
+application-secret.*
+
+### Docs / OS / Logs ###
+HELP.md
+.DS_Store
+Thumbs.db
+*.log
