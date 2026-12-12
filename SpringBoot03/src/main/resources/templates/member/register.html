@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>회원가입</title>
+</head>
+<body>
+<h1>Register</h1>
+
+<form th:action="@{register}" method="post"><!--GET 방식으로 여기오면 html 응답해주고, 얘가 POST 신호 주겠네-->
+    <table border="1"> <!--username password name 입력 받는 곳-->
+        <tr>
+            <th>아이디</th>
+            <td><input type="text" name="username" required></td>
+        </tr>
+        <tr>
+            <th>비밀번호</th>
+            <td><input type="password" name="password" required></td>
+        </tr>
+        <tr>
+            <th>이름</th>
+            <td><input type="text" name="name" required></td>
+        </tr>
+        <tr>
+            <td colspan="2" align="right">
+                <input type="button" onclick="location.href='login'" value="login">
+                <input type="submit" value="register">
+            </td>
+        </tr>
+    </table>
+</form>
+</body>
+</html>

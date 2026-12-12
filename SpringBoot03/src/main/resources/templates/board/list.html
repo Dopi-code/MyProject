@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+    <h1 th:text="'hello,' + (${member} !=null ? ${member.name} : 'guest') "}></h1>
+
+    <h3 th:if="${member != null}">
+        <a th:href="@{/member/logout}">logout</a>
+    </h3>
+    <h3 th:unless="${member != null}">
+        <a th:href="@{/member/login}">login</a>
+    </h3>
+
+    <h1>List</h1>
+
+    <div>
+        <table border="1">
+            <col width="50">
+            <col width="100">
+            <col width="200">
+            <col WIDTH="50">
+            <tr>
+                <th>id</th>
+                <th>writer</th>
+                <th><a>title</a></th>
+                <th>createdAt</th>
+            </tr>
+            <tr th:if="${list.size() == 0}">
+                <td colspan="4">-----작성된 글이 존재하지 않습니다-----</td>
+            </tr>
+            <tr th:unless="${list.size() == 0}" th:each="dto:${list}"> <!-- /datail 로 GET 신호줘.-->
+                <td th:text="${dto.id}"></td>
+                <td th:text="${dto.writer}"></td>
+                <td><a th:href="|@{/board/detail}?id=${dto.id}|" th:text="${dto.title}"></a></td>
+                <td th:text="${dto.createdAt}"></td>
+            </tr>
+            <tr>
+                <td colspan="4" align="right">
+                    <input type="button" onclick="location.href='insert'" th:value="insert"/>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
